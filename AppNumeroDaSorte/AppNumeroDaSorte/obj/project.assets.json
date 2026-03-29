@@ -20646,11 +20646,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/josenilo/Documents/Developer/Curso Maui/AppNumeroDaSorte/AppNumeroDaSorte.csproj",
+      "projectUniqueName": "/Users/josenilo/Projects/git/Developer/Curso Maui/AppNumeroDaSorte/AppNumeroDaSorte/AppNumeroDaSorte.csproj",
       "projectName": "AppNumeroDaSorte",
-      "projectPath": "/Users/josenilo/Documents/Developer/Curso Maui/AppNumeroDaSorte/AppNumeroDaSorte.csproj",
+      "projectPath": "/Users/josenilo/Projects/git/Developer/Curso Maui/AppNumeroDaSorte/AppNumeroDaSorte/AppNumeroDaSorte.csproj",
       "packagesPath": "/Users/josenilo/.nuget/packages/",
-      "outputPath": "/Users/josenilo/Documents/Developer/Curso Maui/AppNumeroDaSorte/obj/",
+      "outputPath": "/Users/josenilo/Projects/git/Developer/Curso Maui/AppNumeroDaSorte/AppNumeroDaSorte/obj/",
       "projectStyle": "PackageReference",
       "crossTargeting": true,
       "configFilePaths": [
